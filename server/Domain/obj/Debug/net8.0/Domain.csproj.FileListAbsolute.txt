@@ -1,0 +1,11 @@
+/Users/ilma/Desktop/LoginRegister/server/Domain/bin/Debug/net8.0/Domain.deps.json
+/Users/ilma/Desktop/LoginRegister/server/Domain/bin/Debug/net8.0/Domain.dll
+/Users/ilma/Desktop/LoginRegister/server/Domain/bin/Debug/net8.0/Domain.pdb
+/Users/ilma/Desktop/LoginRegister/server/Domain/obj/Debug/net8.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ilma/Desktop/LoginRegister/server/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
+/Users/ilma/Desktop/LoginRegister/server/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
+/Users/ilma/Desktop/LoginRegister/server/Domain/obj/Debug/net8.0/Domain.csproj.CoreCompileInputs.cache
+/Users/ilma/Desktop/LoginRegister/server/Domain/obj/Debug/net8.0/Domain.dll
+/Users/ilma/Desktop/LoginRegister/server/Domain/obj/Debug/net8.0/refint/Domain.dll
+/Users/ilma/Desktop/LoginRegister/server/Domain/obj/Debug/net8.0/Domain.pdb
+/Users/ilma/Desktop/LoginRegister/server/Domain/obj/Debug/net8.0/ref/Domain.dll

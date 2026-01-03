@@ -1,0 +1,15 @@
+/Users/ilma/Desktop/LoginRegister/server/Application/bin/Debug/net8.0/Application.deps.json
+/Users/ilma/Desktop/LoginRegister/server/Application/bin/Debug/net8.0/Application.dll
+/Users/ilma/Desktop/LoginRegister/server/Application/bin/Debug/net8.0/Application.pdb
+/Users/ilma/Desktop/LoginRegister/server/Application/bin/Debug/net8.0/Domain.dll
+/Users/ilma/Desktop/LoginRegister/server/Application/bin/Debug/net8.0/Domain.pdb
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/Application.csproj.AssemblyReference.cache
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/Application.AssemblyInfoInputs.cache
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/Application.AssemblyInfo.cs
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/Application.csproj.CoreCompileInputs.cache
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/Applicat.44B5EDA2.Up2Date
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/Application.dll
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/refint/Application.dll
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/Application.pdb
+/Users/ilma/Desktop/LoginRegister/server/Application/obj/Debug/net8.0/ref/Application.dll
