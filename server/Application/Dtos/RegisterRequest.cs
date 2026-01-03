@@ -8,7 +8,7 @@ namespace Application.Dtos
         public string ConfirmPassword { get; set; }
         public string PhoneNumber { get; set; }
         
-        // Opciono prilikom registracije
+        // Opcionalno prilikom registracije
         public string? FirstName { get; set; }
         public string? LastName { get; set; }
     }

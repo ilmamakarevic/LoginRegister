@@ -6,11 +6,11 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace API.Controllers
 {
-    [ApiController]  // Označava da je ovo API kontroler
+    [ApiController]  
     [Route("api/[controller]")]  // URL: api/auth
     public class AuthController : ControllerBase
     {
-        // Dependency Injection - ubacujemo servise preko konstruktora
+        // Dependency Injection
         private readonly IUserRepository _userRepository;
         private readonly IPasswordHasher _passwordHasher;
         private readonly IJwtTokenGenerator _jwtTokenGenerator;
@@ -30,7 +30,7 @@ namespace API.Controllers
         [HttpPost("register")]
         public async Task<IActionResult> Register([FromBody] RegisterRequest request)
         {
-            // 1. Proveri da li email već postoji
+            // da li email već postoji
             if (await _userRepository.EmailExistsAsync(request.Email))
             {
                 return BadRequest(new RegisterResponse
@@ -42,7 +42,7 @@ namespace API.Controllers
                 });
             }
 
-            // 2. Proveri da li username već postoji
+            // da li username već postoji
             if (await _userRepository.UsernameExistsAsync(request.Username))
             {
                 return BadRequest(new RegisterResponse
@@ -54,10 +54,10 @@ namespace API.Controllers
                 });
             }
 
-            // 3. Hashiraj password
+            // Hashira password
             var passwordHash = _passwordHasher.HashPassword(request.Password);
 
-            // 4. Kreiraj novog korisnika
+            // Kreira novog korisnika
             var user = new User(
                 username: request.Username,
                 email: request.Email,
@@ -69,10 +69,10 @@ namespace API.Controllers
                 LastName = request.LastName
             };
 
-            // 5. Sačuvaj u bazu
+            // Sprema u bazu
             await _userRepository.AddAsync(user);
 
-            // 6. Vrati uspešan odgovor
+            
             return Ok(new RegisterResponse
             {
                 Success = true,
